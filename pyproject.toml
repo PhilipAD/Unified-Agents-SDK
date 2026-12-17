@@ -34,7 +34,7 @@ dependencies = [
     "google-genai>=1.47,<2",    # 1.47.0 — Gemini via google-genai (not google-generativeai)
     "groq>=1.0,<2",             # 1.0.0  — Groq (v1 is a breaking re-release)
     "mistralai>=1.10,<2",       # 1.10.0 — Mistral SDK v1 (chat + agents API)
-    "mcp>=1.26,<2",             # 1.26.0 — MCP client (streamable_http / sse)
+    "mcp>=1.26,<3",             # 1.26.0 — MCP client (streamable_http / sse)
     # Web framework + transport
     "fastapi>=0.115,<1",        # 0.135.2 latest stable
     "uvicorn[standard]>=0.30,<1",  # 0.42.0 latest stable
